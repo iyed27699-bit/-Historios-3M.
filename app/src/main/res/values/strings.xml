@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تاريخيوس — Historios 3M</string>
+    <string name="app_subtitle">التاريخ — السنة الثالثة متوسط (الجيل الثاني)</string>
+    <string name="splash_tagline">بوصلتك التفاعلية لاكتشاف أسرار التاريخ</string>
+    <string name="nav_path">المسار</string>
+    <string name="nav_maps">الخرائط</string>
+    <string name="nav_summaries">الملخصات</string>
+    <string name="nav_quiz">اختبر نفسك</string>
+    <string name="nav_exams">الفروض</string>
+    <string name="skip_action">تخطي</string>
+    <string name="start_journey">ابدأ المغامرة التاريخية</string>
+    <string name="unlimited_energy">طاقة لا محدودة</string>
+    <string name="toggle_sound">تبديل الصوت</string>
+    <string name="open_profile">الملف الشخصي</string>
+    <string name="listen_button">استمع للشرح</string>
+    <string name="stop_listening">إيقاف الصوت</string>
+</resources>

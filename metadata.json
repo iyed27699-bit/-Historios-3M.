@@ -1,0 +1,6 @@
+{
+  "name": "تاريخيوس — Historios 3M",
+  "description": "تطبيق تعليمي تفاعلي عصري لمادة التاريخ للسنة الثالثة متوسط (الجيل الثاني) مع شخصيات ناطقة، خرائط متحركة، ملخصات، اختبارات وفروض مصححة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
